@@ -1,0 +1,41 @@
+body{
+  background-color: black;
+  color: aliceblue;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;
+  justify-content: center;
+  
+}
+.Counter{
+  border: 2px solid white;
+  width: 350px;
+  height: 300px;
+  border-radius: 9px;
+  align-items: center;
+  margin-top: 8em;
+  
+}
+.methods{
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  
+}
+button{
+  color: black;
+  border: 2px solid white;
+  border-radius: 3px;
+  background-color: black;
+  color: white;
+  font-size: 15px;
+}
+h1{
+  font-size: 50px;
+}
+.child{
+  margin: 10px;
+}
+button:hover{
+  background-color: white;
+  color: black;
+}
